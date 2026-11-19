@@ -5,8 +5,30 @@
     <link>https://matthewskiles.com</link>
     <description>Icon and Visual Designer</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 15 Nov 2026 09:32:08 +1300</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 07:34:48 +1300</lastBuildDate>
     <atom:link href="https://matthewskiles.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>CtxLens — App Icon</title>
+      <link>https://matthewskiles.com/app-icons/ctxlens/</link>
+      <description>
+      <![CDATA[<img src="https://matthewskiles.com/images/app-icons/ctxlens@2x.webp" alt="App icon design for CtxLens." />
+      App icon design for CtxLens.]]></description>
+      <pubDate>Fri, 20 Nov 2026 07:34:48 +1300</pubDate>
+      <guid isPermaLink="true">https://matthewskiles.com/app-icons/ctxlens/</guid>
+      <category>App Icon</category>
+    </item>
+
+    <item>
+      <title>Setlist HQ — App Icon</title>
+      <link>https://matthewskiles.com/app-icons/setlist-hq/</link>
+      <description>
+      <![CDATA[<img src="https://matthewskiles.com/images/app-icons/setlist-hq@2x.webp" alt="App icon design for Setlist HQ." />
+      App icon design for Setlist HQ.]]></description>
+      <pubDate>Fri, 20 Nov 2026 07:34:48 +1300</pubDate>
+      <guid isPermaLink="true">https://matthewskiles.com/app-icons/setlist-hq/</guid>
+      <category>App Icon</category>
+    </item>
 
     <item>
       <title>Sleep++ — Illustration</title>
