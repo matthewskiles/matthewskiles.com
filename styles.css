@@ -1506,3 +1506,20 @@ footer .social-links a:hover svg {
 		justify-content: center;
 	}
 }
+
+
+/* Lazy-loaded portfolio images fade in once, without changing their layout. */
+@media (prefers-reduced-motion: no-preference) {
+	.portfolio-grid img.image-fade-pending {
+		opacity: 0;
+	}
+
+	.portfolio-grid img.image-fade-in {
+		animation: portfolio-image-fade-in 250ms ease-out;
+	}
+}
+
+@keyframes portfolio-image-fade-in {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}

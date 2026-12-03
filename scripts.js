@@ -38,3 +38,49 @@ document.addEventListener('DOMContentLoaded', function() {
 		link.href = 'mailto:' + email + '?subject=' + encodeURIComponent(subject);
 	});
 });
+
+// Reveal below-the-fold portfolio images once they are loaded and visible.
+(() => {
+	const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+	if (reducedMotion.matches || !('IntersectionObserver' in window)) return;
+
+	const pending = new Set();
+	const observer = new IntersectionObserver((entries) => {
+		entries.forEach(({ target: image, isIntersecting }) => {
+			image.dataset.fadeInView = isIntersecting ? 'true' : 'false';
+			if (isIntersecting) reveal(image);
+		});
+	});
+
+	function finish(image) {
+		image.classList.remove('image-fade-pending');
+		pending.delete(image);
+		observer.unobserve(image);
+	}
+
+	function reveal(image) {
+		if (!pending.has(image) || !image.complete || image.dataset.fadeInView !== 'true') return;
+		finish(image);
+		if (image.naturalWidth > 0 && !reducedMotion.matches) {
+			image.classList.add('image-fade-in');
+			image.addEventListener('animationend', () => image.classList.remove('image-fade-in'), { once: true });
+		}
+	}
+
+	document.querySelectorAll('.portfolio-grid img[loading="lazy"]').forEach((image) => {
+		// Leave images already in the initial viewport visible immediately.
+		if (image.getBoundingClientRect().top < window.innerHeight) return;
+		pending.add(image);
+		image.classList.add('image-fade-pending');
+		image.addEventListener('load', () => reveal(image), { once: true });
+		image.addEventListener('error', () => finish(image), { once: true });
+		observer.observe(image);
+	});
+
+	reducedMotion.addEventListener('change', () => {
+		if (reducedMotion.matches) {
+			pending.forEach(finish);
+			observer.disconnect();
+		}
+	});
+})();
