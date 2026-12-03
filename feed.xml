@@ -5,8 +5,19 @@
     <link>https://matthewskiles.com</link>
     <description>Icon and Visual Designer</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 07:14:49 +1300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:03:51 +1300</lastBuildDate>
     <atom:link href="https://matthewskiles.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Nysa — App Icon</title>
+      <link>https://matthewskiles.com/app-icons/nysa/</link>
+      <description>
+      <![CDATA[<img src="https://matthewskiles.com/images/app-icons/nysa@2x.webp" alt="App icon design for Nysa." />
+      App icon design for Nysa.]]></description>
+      <pubDate>Thu, 03 Dec 2026 19:03:51 +1300</pubDate>
+      <guid isPermaLink="true">https://matthewskiles.com/app-icons/nysa/</guid>
+      <category>App Icon</category>
+    </item>
 
     <item>
       <title>Thimble — App Icon</title>
